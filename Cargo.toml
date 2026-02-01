@@ -1,0 +1,22 @@
+[package]
+name = "dijkstra_algorithm_for_korea_map"
+version = "0.1.0"
+edition = "2021"
+description = "Dijkstra algorithm implementation for Korea road network using OSM data"
+
+[dependencies]
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# PostgreSQL
+sqlx = { version = "0.8", features = ["runtime-tokio", "postgres"] }
+
+# Environment variables
+dotenv = "0.15"
+
+# Error handling
+thiserror = "2"
+anyhow = "1"
+
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
